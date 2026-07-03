@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Mudasir Bashir
 
-Welcome to my GitHub! I'm a passionate **Full-Stack Developer (MERN/PERN + Modern Stack)** focused on building **scalable, high-performance web applications**. I specialize in creating clean architectures, efficient APIs, and seamless user experiences using modern technologies.
+A passionate **Full-Stack Developer (MERN/PERN + Modern Stack)** focused on building **scalable, high-performance web applications**. I specialize in creating clean architectures, efficient APIs, and seamless user experiences using modern technologies.
 
 I enjoy turning complex problems into simple, elegant solutions—and I'm always open to collaboration and impactful projects.
 
@@ -15,7 +15,7 @@ I enjoy turning complex problems into simple, elegant solutions—and I'm always
 - 🤝 Open to **collaboration, freelance work, and open-source contributions**
 
 - 💬 Ask me about:  
-  **React, Next.js, NestJS, TypeScript, APIs, Databases, Full-Stack Architecture**
+  **React.js, Next.js, NestJS, TypeScript, Databases, Full-Stack Architecture**
 
 - 📫 Reach me at:  
   **mudasir.bhatti358@gmail.com**  

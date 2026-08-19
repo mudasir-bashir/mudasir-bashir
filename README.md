@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Mudasir Bashir
 
-A passionate **Full-Stack Developer (MERN/PERN + Modern Stack)** focused on building **scalable, high-performance web applications**. I specialize in creating clean architectures, efficient APIs, and seamless user experiences using modern technologies.
+A passionate **Full-Stack Engineer (MERN/PERN + Modern Stack)** focused on building **scalable, high-performance web applications**. I specialize in creating clean architectures, efficient APIs, and seamless user experiences using modern technologies.
 
 I enjoy turning complex problems into simple, elegant solutions—and I'm always open to collaboration and impactful projects.
 

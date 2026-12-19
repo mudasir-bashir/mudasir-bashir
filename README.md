@@ -173,7 +173,7 @@ Some of the areas I'm working on or exploring:
 
 I'm always interested in connecting with developers, founders, and engineers who enjoy discussing technology, software architecture, and building meaningful products.
 
-- 💻 **GitHub:** [MudasirBashirBhatti](https://github.com/MudasirBashirBhatti)
+- 💻 **GitHub:** [MudasirBashirBhatti](https://github.com/mudasir-bashir)
 - 💼 **LinkedIn:** [Mudasir Bashir](https://www.linkedin.com/in/mudasir-bashir)
 - 📧 **Email:** mudasir.bhatti358@gmail.com
 

@@ -1,107 +1,182 @@
 # 👋 Hi, I'm Mudasir Bashir
 
-A passionate **Full-Stack Engineer (MERN/PERN + Modern Stack)** focused on building **scalable, high-performance web applications**. I specialize in creating clean architectures, efficient APIs, and seamless user experiences using modern technologies.
+### Full-Stack Engineer | Backend Architecture | SaaS & AI Engineering
 
-I enjoy turning complex problems into simple, elegant solutions—and I'm always open to collaboration and impactful projects.
+I'm a Full-Stack Engineer passionate about designing and building scalable software systems, modern web applications, and SaaS products.
+
+My primary focus is on **backend engineering, system architecture, database design, and building reliable applications** using modern technologies.
+
+I enjoy solving real-world engineering problems, exploring architectural patterns, and transforming complex ideas into practical software solutions.
+
+- 🔭 Currently working with **Next.js, React, NestJS, TypeScript, and PostgreSQL**
+- 🏗️ Exploring **System Design, Multi-Tenant Architecture, and Scalable SaaS Systems**
+- 🧠 Building knowledge in **AI Engineering, RAG Systems, and LLM-powered applications**
+- 🗄️ Experienced with relational and NoSQL databases
+- 🚀 Interested in software architecture, performance optimization, and engineering best practices
+- 🤝 Open to interesting collaborations, freelance opportunities, and open-source projects.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently building **full-stack applications** using **Next.js, React.js, NestJS, and TypeScript**
-- 🧠 Strong focus on **scalable backend architecture** and **clean frontend systems**
-- ⚡ Experienced with both **NoSQL (MongoDB)** and **SQL (PostgreSQL)** databases
-- 🚀 Continuously improving in **system design, performance optimization, and best practices**
-- 🤝 Open to **collaboration, freelance work, and open-source contributions**
+I enjoy working across the entire software development lifecycle, from designing database schemas and backend architectures to building responsive frontend applications.
 
-- 💬 Ask me about:  
-  **React.js, Next.js, NestJS, TypeScript, Databases, Full-Stack Architecture**
+My engineering interests include:
 
-- 📫 Reach me at:  
-  **mudasir.bhatti358@gmail.com**  
-  or connect on **LinkedIn**
+- **Backend Engineering:** Designing modular, maintainable, and scalable backend systems.
+- **System Design:** Understanding distributed systems, architectural trade-offs, and system scalability.
+- **Database Engineering:** Relational database design, data modeling, and query optimization.
+- **SaaS Development:** Multi-tenant applications, authentication, authorization, and subscription-based platforms.
+- **AI Engineering:** Exploring LLMs, Retrieval-Augmented Generation (RAG), embeddings, and vector databases.
+
+I believe good software engineering is not just about writing code; it's about understanding problems, making thoughtful architectural decisions, and building systems that can evolve over time.
 
 ---
 
-## 🧠 Tech Stack
+## 🧠 Technical Skills
 
-### ⚛️ Frontend
-- **React.js**
-- **Next.js**
-- **TypeScript**
-- **Redux Toolkit**
-- **Tailwind CSS**
+### ⚛️ Frontend Engineering
+- React.js
+- Next.js (App Router)
+- TypeScript
+- JavaScript
+- Redux Toolkit
+- TanStack Query
+- Tailwind CSS
+- CSS Modules / SCSS
 
-### 🖥️ Backend
-- **NestJS**
-- **Node.js**
-- **REST APIs / Scalable Backend Architecture**
+### 🖥️ Backend Engineering
+- Node.js
+- NestJS
+- Express.js
+- RESTful API Design
+- Modular Backend Architecture
+- Authentication & Authorization
+- JWT & Role-Based Access Control
+- DTO Validation
+- API Integration
 
-### 📱 Mobile
-- React Native
+### 🗄️ Database & ORM
+- PostgreSQL
+- MongoDB
+- Prisma ORM
+- Mongoose
+- Database Modeling & Schema Design
+- Relational Database Design
 
-### 🗄️ Database
-- **MongoDB**
-- **PostgreSQL**
+### 🤖 AI Engineering & RAG
+- Python
+- FastAPI
+- LangChain
+- Hugging Face
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Text Embeddings
+- Vector Databases
+- Qdrant
+- ChromaDB
+
+### 🏗️ Software Architecture & System Design
+- Modular Monolith Architecture
+- Multi-Tenant Architecture
+- Database Architecture
+- API Architecture
+- System Design Fundamentals
+- Scalable Application Design
+- Performance Optimization
+- Software Design Principles
 
 ### ⚙️ Tools & DevOps
-- **Git & GitHub**
-- **Postman**
-- **JWT Authentication**
-- **Nginx (Basic Deployment)**
+- Git & GitHub
+- Postman
+- VS Code
+- Nginx
+- Vercel
+- Cloudinary
+- Linux / Deployment Fundamentals
+
+### 📱 Mobile Development
+- React Native
 
 ---
 
 ## 🛠️ Technologies & Tools
 
 ### Frontend
-![React](https://img.shields.io/badge/-React-61dafb?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/-Redux%20Toolkit-764abc?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-38b2ac?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 ### Backend
-![NestJS](https://img.shields.io/badge/-NestJS-e0234e?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### Database
-![MongoDB](https://img.shields.io/badge/-MongoDB-4db33d?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+### Database & AI
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
-### Tools
-![Git](https://img.shields.io/badge/-Git-f05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007acc?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
-## 📈 GitHub Stats
+## 🏗️ What I'm Building & Exploring
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=MudasirBashirBhatti&show_icons=true&theme=radical)
+I'm particularly interested in building software products that solve practical business problems.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MudasirBashirBhatti&layout=compact&theme=radical)
+Some of the areas I'm working on or exploring:
+
+- **SaaS Platforms:** Multi-tenant systems, role-based portals, subscription management, and scalable backend architectures.
+- **POS & Business Management Systems:** Inventory management, digital accounting, order processing, and payment integrations.
+- **AI-powered Applications:** RAG pipelines, intelligent document processing, and LLM-based applications.
+- **System Design:** Database architecture, API design, background processing, caching, and application scalability.
+
+---
+
+## 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MudasirBashirBhatti&show_icons=true&theme=radical&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MudasirBashirBhatti&layout=compact&theme=radical&hide_border=true)
 
 ---
 
 ## 🔥 GitHub Streak
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=MudasirBashirBhatti&theme=radical)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=MudasirBashirBhatti&theme=radical&hide_border=true)
 
 ---
 
-## 🌱 Let’s Connect
+## 🌱 Currently Learning
 
-- 💻 GitHub: https://github.com/MudasirBashirBhatti  
-- 📲 LinkedIn: https://www.linkedin.com/in/mudasir-bashir  
-
----
-
-## 🤝 Open Source & Collaboration
-
-I actively believe in **building in public** and contributing to meaningful projects.  
-If you have an idea, startup, SaaS, or open-source project — let's collaborate.
+- Advanced NestJS & Backend Architecture
+- Database Internals & PostgreSQL
+- System Design & Distributed Systems
+- Python & AI Engineering
+- RAG Architecture & Vector Search
+- LLM-powered Application Development
 
 ---
 
-⭐️ *Thanks for visiting my profile!*
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, founders, and engineers who enjoy discussing technology, software architecture, and building meaningful products.
+
+- 💻 **GitHub:** [MudasirBashirBhatti](https://github.com/MudasirBashirBhatti)
+- 💼 **LinkedIn:** [Mudasir Bashir](https://www.linkedin.com/in/mudasir-bashir)
+- 📧 **Email:** mudasir.bhatti358@gmail.com
+
+---
+
+⭐ *Building software, exploring architecture, and continuously learning.*
